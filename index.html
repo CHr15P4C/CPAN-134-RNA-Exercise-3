@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>HTML Form</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+
+<body>
+    <form  action="#" method="post" target="_self">
+        
+        <header>Registration Form</header>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br>
+        <br>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+        <br>
+        <br>
+
+        <label for="password">Password: </label>
+        <input type="password" name="password" id="password" required>
+        <br>
+        <br>
+
+        <fieldset>
+            <legend>Gender: </legend>
+            <label><input type="radio" name="gender" value="male">Male</label>
+            <label><input type="radio" name="gender" value="female">Female</label>
+            <label><input type="radio" name="gender" value="other">Other</label>
+        </fieldset>
+        <br>
+
+        <label for="dob">Date of Birth: </label>
+        <input type="date" name="dob" id="dob">
+        <br>
+        <br>
+
+        <label><input type="checkbox" name="terms" required>I agree for this company to take all my rights lol</label>
+        <br>
+        <label><input type="checkbox" name="newsletter">Subscribe to newsletter to get the spam</label>
+        <br>
+        <br>
+        <section>
+            <input type="submit"></input>
+            <input type="reset"></input>
+        </section>
+    </form>
+    <footer>
+        <p>Thanks for taking a look.</p>
+    </footer>
+
+</body>
+
+</html>
